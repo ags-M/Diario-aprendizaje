@@ -20,7 +20,7 @@ Estas tres notas definen mi identidad, mi sistema y mis metas:
 ## 🛠️ Stack y Herramientas
 - **Gestión del conocimiento:** Obsidian (Markdown local).
 - **Control de versiones:** Git & GitHub.
-- **Metodología:** Roadmap Autodidacta de 6 meses (Proyecto "Aprendiz IA").
+- **Metodología:** Roadmap de 6 meses (Proyecto "Aprendiz IA").
 - **Enfoque:** Clean Architecture, RAG, Agentes de IA, OWASP, LLMOps.
 
 ## 🔗 Repositorio Principal
