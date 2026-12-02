@@ -6,7 +6,7 @@
 > **Estado:** 🟢 En progreso (Mes 1 - Semana 1)
 
 ## 📖 ¿Qué es este repositorio?
-Este es mi **"segundo cerebro"**. Aquí documento mi viaje autodidacta de 6 meses para convertirme en un desarrollador de software especializado en Inteligencia Artificial aplicada a la salud. 
+Este es mi **"segundo cerebro"**. Aquí documento mi viaje de aprendizaje de 6 meses para convertirme en un desarrollador de software especializado en Inteligencia Artificial aplicada a la salud. 
 
 No es solo un repositorio de notas; es la evidencia de mi **metacognición**, mi consistencia y mi capacidad para aplicar principios de la psicología cognitiva (como *active recall* y *spaced repetition*) al aprendizaje de la programación.
 
