@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
+                "file": "01_Diario/1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
                 "mode": "preview",
                 "source": false
               },
@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2.-Cómo voy a estudiar (mi sistema).md.md",
+                "file": "01_Diario/1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.-Cómo voy a estudiar (mi sistema).md"
+              "title": "1.-🎯 Por qué estudio esto 🩺 💻 🚀"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,12 +214,14 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "2082890135f5a650",
+  "active": "5aff55fe9e3719b5",
   "lastOpenFiles": [
-    "2.-⚙️ Cómo voy a estudiar (Mi Sistema Cognitivo 🧠 ✨).md",
-    "1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
-    "3.-🚀 Qué espero lograr en seis meses.md",
-    "El_Nuevo_Programador.png",
+    "02_Conceptos",
+    "02_conceptos.md",
+    "01_Diario/1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
+    "01_Diario/2.-⚙️ Cómo voy a estudiar (Mi Sistema Cognitivo 🧠 ✨).md",
+    "01_Diario/3.-🚀 Qué espero lograr en seis meses.md",
+    "01_Diario/El_Nuevo_Programador.png",
     "Primeros pasos.md",
     "Sin título 1.md",
     "Bienvenido.md",
