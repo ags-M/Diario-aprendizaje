@@ -27,4 +27,4 @@ Estas tres notas definen mi identidad, mi sistema y mis metas:
 
 ---
 *"La IA es mi copiloto para acelerar mi aprendizaje, pero yo soy el piloto que toma las decisiones y garantiza la calidad."*
->>>>>>> 891f6f34c5733e09f8bd25fd93a9e8de3e01694a
+
