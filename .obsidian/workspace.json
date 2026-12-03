@@ -11,10 +11,14 @@
             "id": "d01f91821fb0b44d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "01_Diario/1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "1.-🎯 Por qué estudio esto 🩺 💻 🚀"
             }
           }
         ]
@@ -90,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ea8fe9a38e5a49c9",
@@ -195,19 +200,19 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "2cc5ac5b2aac294f",
+  "active": "d01f91821fb0b44d",
   "lastOpenFiles": [
+    "01_Diario/3.-🚀 Qué espero lograr en seis meses.md",
+    "01_Diario/2.-⚙️ Cómo voy a estudiar (Mi Sistema Cognitivo 🧠 ✨).md",
+    "01_Diario/1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
     "05_Recursos",
     "04_Plantillas",
     "Sin título 1.md",
     "Sin título.md",
-    "01_Diario/1.-🎯 Por qué estudio esto 🩺 💻 🚀.md",
     "03_Proyectos",
     "README.md",
     "02_Conceptos",
     "02_conceptos.md",
-    "01_Diario/2.-⚙️ Cómo voy a estudiar (Mi Sistema Cognitivo 🧠 ✨).md",
-    "01_Diario/3.-🚀 Qué espero lograr en seis meses.md",
     "05_Recursos/El_Nuevo_Programador.png",
     "Primeros pasos.md",
     "Bienvenido.md",
