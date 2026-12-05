@@ -38,9 +38,9 @@ Aquí te lo explico de forma directa:
 1.-Reducción de la Carga Cognitiva:
  
 El cerebro humano es excelente generando ideas, pero gasta mucha energía intentando retenarlas.
-El concepto de "Segundo Cerebro" (popularizado por Tiago Forte, [libro-pdf](https://www.libro1.mx/pdf-view/construyendo-un-segundo-cerebro.pdf) dicta que debes sacar la información de tu cabeza
-y ponerla en un sistema de confianza. Así liberas recursos cognitivos para el análisis crítico y la creatividad. Si estas interesado en todo esto y ademas reconfigurar
-una nueva conciencia, te recomiendo leer mi trabajo ["Tiempo Subjetivo, mindfulness (es decir: tener plena conciencia) e interser"](https://github.com/ags-M/El-segundo-cerebro/blob/main/Manuscrito_Corregido_Tiempo_Subjetivo_Mindfulness.pdf)
+El concepto de "Segundo Cerebro" (popularizado por Tiago Forte, [libro-pdf](https://www.libro1.mx/pdf-view/construyendo-un-segundo-cerebro.pdf) 
+dicta que debes sacar la información de tu cabeza y ponerla en un sistema de confianza. 
+Así liberas recursos cognitivos para el análisis crítico y la creatividad. 
 
 2.-Memoria Asociativa (Enlaces Bidireccionales):
 
